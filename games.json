@@ -1,0 +1,1780 @@
+[
+ {
+  "title": "ActRaiser",
+  "system": "snes",
+  "file": "ActRaiser (USA).zip",
+  "core": "snes9x",
+  "art": "snes_ActRaiser _USA_.jpg"
+ },
+ {
+  "title": "ActRaiser 2",
+  "system": "snes",
+  "file": "ActRaiser 2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_ActRaiser 2 _USA_.jpg"
+ },
+ {
+  "title": "The Addams Family",
+  "system": "snes",
+  "file": "Addams Family, The (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Addams Family_ The _USA_.jpg"
+ },
+ {
+  "title": "Addams Family Values",
+  "system": "snes",
+  "file": "Addams Family Values (USA) (En,Fr,De).zip",
+  "core": "snes9x",
+  "art": "snes_Addams Family Values _USA_ _En_Fr_De_.jpg"
+ },
+ {
+  "title": "Addams Family, The: Pugsley's Scavenger Hunt",
+  "system": "snes",
+  "file": "Addams Family, The - Pugsley's Scavenger Hunt (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Addams Family_ The - Pugsley_s Scavenger Hunt _USA_.jpg"
+ },
+ {
+  "title": "Aladdin",
+  "system": "snes",
+  "file": "Aladdin (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Aladdin _USA_.jpg"
+ },
+ {
+  "title": "Alex Kidd in the Enchanted Castle",
+  "system": "md",
+  "file": "Alex Kidd in the Enchanted Castle (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Alex Kidd in the Enchanted Castle _USA_.jpg"
+ },
+ {
+  "title": "Altered Beast",
+  "system": "md",
+  "file": "Altered Beast (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Altered Beast _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Arkanoid - Doh It Again",
+  "system": "snes",
+  "file": "Arkanoid - Doh It Again (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Arkanoid - Doh It Again _USA_.jpg"
+ },
+ {
+  "title": "Baseball Stars 2",
+  "system": "neogeo",
+  "file": "bstars2.zip",
+  "core": "fbneo",
+  "art": "neogeo_bstars2.jpg"
+ },
+ {
+  "title": "Baseball Stars Professional",
+  "system": "neogeo",
+  "file": "bstars.zip",
+  "core": "fbneo",
+  "art": "neogeo_bstars.jpg"
+ },
+ {
+  "title": "Batman",
+  "system": "nes",
+  "file": "Batman (U).nes",
+  "core": "fceumm",
+  "art": "nes_Batman _U_.jpg"
+ },
+ {
+  "title": "Batman",
+  "system": "pce",
+  "file": "Batman (Japan).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Batman _Japan_.jpg"
+ },
+ {
+  "title": "Battletoads",
+  "system": "md",
+  "file": "Battletoads (World).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Battletoads _World_.jpg"
+ },
+ {
+  "title": "Battletoads-Double Dragon",
+  "system": "snes",
+  "file": "Battletoads-Double Dragon (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Battletoads-Double Dragon _USA_.jpg"
+ },
+ {
+  "title": "Blazing Lazers",
+  "system": "pce",
+  "file": "Blazing Lazers (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Blazing Lazers _USA_.jpg"
+ },
+ {
+  "title": "Bomberman '93",
+  "system": "pce",
+  "file": "Bomberman '93 (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Bomberman _93 _USA_.jpg"
+ },
+ {
+  "title": "Bomberman '94",
+  "system": "pce",
+  "file": "Bomberman '94 (Japan).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Bomberman _94 _Japan_.jpg"
+ },
+ {
+  "title": "Bonk's Adventure",
+  "system": "pce",
+  "file": "Bonk's Adventure (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Bonk_s Adventure _USA_.jpg"
+ },
+ {
+  "title": "Bonk's Revenge",
+  "system": "pce",
+  "file": "Bonk's Revenge (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Bonk_s Revenge _USA_.jpg"
+ },
+ {
+  "title": "Breakers",
+  "system": "neogeo",
+  "file": "breakers.zip",
+  "core": "fbneo",
+  "art": "neogeo_breakers.jpg"
+ },
+ {
+  "title": "Breakers Revenge",
+  "system": "neogeo",
+  "file": "breakrev.zip",
+  "core": "fbneo",
+  "art": "neogeo_breakrev.jpg"
+ },
+ {
+  "title": "Bubsy II",
+  "system": "md",
+  "file": "Bubsy II (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Bubsy II _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Bubsy in Claws Encounters of the Furred Kind",
+  "system": "md",
+  "file": "Bubsy in Claws Encounters of the Furred Kind (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Bubsy in Claws Encounters of the Furred Kind _USA_ Europe_.jpg"
+ },
+ {
+  "title": "California Games",
+  "system": "nes",
+  "file": "California Games (U).nes",
+  "core": "fceumm",
+  "art": "nes_California Games _U_.jpg"
+ },
+ {
+  "title": "California Games II",
+  "system": "snes",
+  "file": "California Games II (USA).zip",
+  "core": "snes9x",
+  "art": "snes_California Games II _USA_.jpg"
+ },
+ {
+  "title": "Castlevania",
+  "system": "nes",
+  "file": "Castlevania (E).nes",
+  "core": "fceumm",
+  "art": "nes_Castlevania _E_.jpg"
+ },
+ {
+  "title": "Castlevania - Dracula X",
+  "system": "snes",
+  "file": "Castlevania - Dracula X (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Castlevania - Dracula X _USA_.jpg"
+ },
+ {
+  "title": "Castlevania 2: Simon's Quest",
+  "system": "nes",
+  "file": "Castlevania 2 - Simon's Quest (U).nes",
+  "core": "fceumm",
+  "art": "nes_Castlevania 2 - Simon_s Quest _U_.jpg"
+ },
+ {
+  "title": "Castlevania III: Dracula's Curse",
+  "system": "nes",
+  "file": "Castlevania III - Dracula's Curse (Europe).nes",
+  "core": "fceumm",
+  "art": "nes_Castlevania III - Dracula_s Curse _Europe_.jpg"
+ },
+ {
+  "title": "Chip 'n Dale: Rescue Rangers",
+  "system": "nes",
+  "file": "Chip 'n Dale - Rescue Rangers (USA).nes",
+  "core": "fceumm",
+  "art": "nes_Chip _n Dale - Rescue Rangers _USA_.jpg"
+ },
+ {
+  "title": "Chrono Trigger",
+  "system": "snes",
+  "file": "Chrono Trigger (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Chrono Trigger _USA_.jpg"
+ },
+ {
+  "title": "Contra",
+  "system": "nes",
+  "file": "Contra (U).nes",
+  "core": "fceumm",
+  "art": "nes_Contra _U_.jpg"
+ },
+ {
+  "title": "Contra - Hard Corps",
+  "system": "md",
+  "file": "Contra - Hard Corps (USA, Korea).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Contra - Hard Corps _USA_ Korea_.jpg"
+ },
+ {
+  "title": "Contra III: The Alien Wars",
+  "system": "snes",
+  "file": "Contra III - The Alien Wars (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Contra III - The Alien Wars _USA_.jpg"
+ },
+ {
+  "title": "Daffy Duck in Hollywood",
+  "system": "md",
+  "file": "Daffy Duck in Hollywood (Europe) (En,Fr,De,Es,It).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Daffy Duck in Hollywood _Europe_ _En_Fr_De_Es_It_.jpg"
+ },
+ {
+  "title": "Darius Alpha",
+  "system": "pce",
+  "file": "Darius Alpha (Japan).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Darius Alpha _Japan_.jpg"
+ },
+ {
+  "title": "Darius Plus",
+  "system": "pce",
+  "file": "Darius Plus (Japan).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Darius Plus _Japan_.jpg"
+ },
+ {
+  "title": "Dark Castle",
+  "system": "md",
+  "file": "Dark Castle (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Dark Castle _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Deja Vu",
+  "system": "nes",
+  "file": "Deja Vu (U).nes",
+  "core": "fceumm",
+  "art": "nes_Deja Vu _U_.jpg"
+ },
+ {
+  "title": "Donkey Kong",
+  "system": "nes",
+  "file": "Donkey Kong (World) (Rev A).nes",
+  "core": "fceumm",
+  "art": "nes_Donkey Kong _World_ _Rev A_.jpg"
+ },
+ {
+  "title": "Donkey Kong 3",
+  "system": "nes",
+  "file": "Donkey Kong 3 (JUE).nes",
+  "core": "fceumm",
+  "art": "nes_Donkey Kong 3 _JUE_.jpg"
+ },
+ {
+  "title": "Donkey Kong Country",
+  "system": "snes",
+  "file": "Donkey Kong Country (USA) (Rev 2).zip",
+  "core": "snes9x",
+  "art": "snes_Donkey Kong Country _USA_ _Rev 2_.jpg"
+ },
+ {
+  "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "system": "snes",
+  "file": "Donkey Kong Country 2 - Diddy's Kong Quest (USA) (En,Fr) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Donkey Kong Country 2 - Diddy_s Kong Quest _USA_ _En_Fr_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  "system": "snes",
+  "file": "Donkey Kong Country 3 - Dixie Kong's Double Trouble! (USA) (En,Fr).zip",
+  "core": "snes9x",
+  "art": "snes_Donkey Kong Country 3 - Dixie Kong_s Double Trouble_ _USA_ _En_Fr_.jpg"
+ },
+ {
+  "title": "Donkey Kong Jr.",
+  "system": "nes",
+  "file": "Donkey Kong Jr. (World) (Rev A).nes",
+  "core": "fceumm",
+  "art": "nes_Donkey Kong Jr. _World_ _Rev A_.jpg"
+ },
+ {
+  "title": "Double Dragon",
+  "system": "md",
+  "file": "Double Dragon (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Double Dragon _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Double Dragon 3: The Arcade Game",
+  "system": "md",
+  "file": "Double Dragon 3 - The Arcade Game (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Double Dragon 3 - The Arcade Game _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Double Dragon II: The Revenge",
+  "system": "md",
+  "file": "Double Dragon II - The Revenge (Japan).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Double Dragon II - The Revenge _Japan_.jpg"
+ },
+ {
+  "title": "Double Dragon V: The Shadow Falls",
+  "system": "md",
+  "file": "Double Dragon V - The Shadow Falls (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Double Dragon V - The Shadow Falls _USA_.jpg"
+ },
+ {
+  "title": "Dr Mario",
+  "system": "nes",
+  "file": "Dr Mario (E).nes",
+  "core": "fceumm",
+  "art": "nes_Dr Mario _E_.jpg"
+ },
+ {
+  "title": "Dragon Warrior",
+  "system": "nes",
+  "file": "Dragon Warrior (USA).nes",
+  "core": "fceumm",
+  "art": "nes_Dragon Warrior _USA_.jpg"
+ },
+ {
+  "title": "Dragon Warrior 2",
+  "system": "nes",
+  "file": "Dragon Warrior 2 (U).nes",
+  "core": "fceumm",
+  "art": "nes_Dragon Warrior 2 _U_.jpg"
+ },
+ {
+  "title": "Dragon Warrior 3",
+  "system": "nes",
+  "file": "Dragon Warrior 3 (U).nes",
+  "core": "fceumm",
+  "art": "nes_Dragon Warrior 3 _U_.jpg"
+ },
+ {
+  "title": "Dragon Warrior 4",
+  "system": "nes",
+  "file": "Dragon Warrior 4 (U).nes",
+  "core": "fceumm",
+  "art": "nes_Dragon Warrior 4 _U_.jpg"
+ },
+ {
+  "title": "Duck Tales",
+  "system": "nes",
+  "file": "Duck Tales (U).nes",
+  "core": "fceumm",
+  "art": "nes_Duck Tales _U_.jpg"
+ },
+ {
+  "title": "Duck Tales 2",
+  "system": "nes",
+  "file": "Duck Tales 2 (U).nes",
+  "core": "fceumm",
+  "art": "nes_Duck Tales 2 _U_.jpg"
+ },
+ {
+  "title": "EarthBound",
+  "system": "snes",
+  "file": "EarthBound (USA).zip",
+  "core": "snes9x",
+  "art": "snes_EarthBound _USA_.jpg"
+ },
+ {
+  "title": "Earthworm Jim",
+  "system": "md",
+  "file": "Earthworm Jim (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Earthworm Jim _USA_.jpg"
+ },
+ {
+  "title": "Earthworm Jim 2",
+  "system": "md",
+  "file": "Earthworm Jim 2 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Earthworm Jim 2 _USA_.jpg"
+ },
+ {
+  "title": "Ecco - The Tides of Time",
+  "system": "md",
+  "file": "Ecco - The Tides of Time (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Ecco - The Tides of Time _USA_.jpg"
+ },
+ {
+  "title": "Ecco the Dolphin",
+  "system": "md",
+  "file": "Ecco the Dolphin (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Ecco the Dolphin _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Excitebike",
+  "system": "nes",
+  "file": "Excitebike (Japan, USA).nes",
+  "core": "fceumm",
+  "art": "nes_Excitebike _Japan_ USA_.jpg"
+ },
+ {
+  "title": "F-Zero",
+  "system": "snes",
+  "file": "F-Zero (USA).zip",
+  "core": "snes9x",
+  "art": "snes_F-Zero _USA_.jpg"
+ },
+ {
+  "title": "Fantasy Zone",
+  "system": "pce",
+  "file": "Fantasy Zone (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Fantasy Zone _USA_.jpg"
+ },
+ {
+  "title": "Fatal Fury",
+  "system": "neogeo",
+  "file": "fatfury1.zip",
+  "core": "fbneo",
+  "art": "neogeo_fatfury1.jpg"
+ },
+ {
+  "title": "Fatal Fury 2",
+  "system": "neogeo",
+  "file": "fatfury2.zip",
+  "core": "fbneo",
+  "art": "neogeo_fatfury2.jpg"
+ },
+ {
+  "title": "Fatal Fury 3",
+  "system": "neogeo",
+  "file": "fatfury3.zip",
+  "core": "fbneo",
+  "art": "neogeo_fatfury3.jpg"
+ },
+ {
+  "title": "Fatal Fury Special",
+  "system": "snes",
+  "file": "Fatal Fury Special (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Fatal Fury Special _USA_.jpg"
+ },
+ {
+  "title": "Final Fantasy II",
+  "system": "snes",
+  "file": "Final Fantasy II (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Final Fantasy II _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Final Fantasy III",
+  "system": "snes",
+  "file": "Final Fantasy III (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Final Fantasy III _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Final Fantasy: Mystic Quest",
+  "system": "snes",
+  "file": "Final Fantasy - Mystic Quest (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Final Fantasy - Mystic Quest _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Final Fight",
+  "system": "snes",
+  "file": "Final Fight (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Final Fight _USA_.jpg"
+ },
+ {
+  "title": "Final Fight 2",
+  "system": "snes",
+  "file": "Final Fight 2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Final Fight 2 _USA_.jpg"
+ },
+ {
+  "title": "Final Fight 3",
+  "system": "snes",
+  "file": "Final Fight 3 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Final Fight 3 _USA_.jpg"
+ },
+ {
+  "title": "Final Lap Twin",
+  "system": "pce",
+  "file": "Final Lap Twin (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Final Lap Twin _USA_.jpg"
+ },
+ {
+  "title": "Galaga '90",
+  "system": "pce",
+  "file": "Galaga '90 (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Galaga _90 _USA_.jpg"
+ },
+ {
+  "title": "Ghosts'n Goblins",
+  "system": "nes",
+  "file": "Ghosts'n Goblins (U).nes",
+  "core": "fceumm",
+  "art": "nes_Ghosts_n Goblins _U_.jpg"
+ },
+ {
+  "title": "Ghouls 'n Ghosts",
+  "system": "md",
+  "file": "Ghouls 'n Ghosts (USA, Europe) (Rev A).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Ghouls _n Ghosts _USA_ Europe_ _Rev A_.jpg"
+ },
+ {
+  "title": "Golden Axe",
+  "system": "md",
+  "file": "Golden Axe (World) (v1.1).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Golden Axe _World_ _v1.1_.jpg"
+ },
+ {
+  "title": "Golden Axe II",
+  "system": "md",
+  "file": "Golden Axe II (World).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Golden Axe II _World_.jpg"
+ },
+ {
+  "title": "Golden Axe III",
+  "system": "md",
+  "file": "Golden Axe III (Japan).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Golden Axe III _Japan_.jpg"
+ },
+ {
+  "title": "Gradius III",
+  "system": "snes",
+  "file": "Gradius III (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Gradius III _USA_.jpg"
+ },
+ {
+  "title": "Hook",
+  "system": "snes",
+  "file": "Hook (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Hook _USA_.jpg"
+ },
+ {
+  "title": "Ikari Warriors",
+  "system": "nes",
+  "file": "Ikari Warriors (E).nes",
+  "core": "fceumm",
+  "art": "nes_Ikari Warriors _E_.jpg"
+ },
+ {
+  "title": "Illusion of Gaia",
+  "system": "snes",
+  "file": "Illusion of Gaia (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Illusion of Gaia _USA_.jpg"
+ },
+ {
+  "title": "J.J. & Jeff",
+  "system": "pce",
+  "file": "J.J. & Jeff (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_J.J. _ Jeff _USA_.jpg"
+ },
+ {
+  "title": "Joe & Mac",
+  "system": "snes",
+  "file": "Joe & Mac (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Joe _ Mac _USA_.jpg"
+ },
+ {
+  "title": "Joe & Mac 2: Lost in the Tropics",
+  "system": "snes",
+  "file": "Joe & Mac 2 - Lost in the Tropics (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Joe _ Mac 2 - Lost in the Tropics _USA_.jpg"
+ },
+ {
+  "title": "Joust",
+  "system": "nes",
+  "file": "Joust (USA).nes",
+  "core": "fceumm",
+  "art": "nes_Joust _USA_.jpg"
+ },
+ {
+  "title": "Jurassic Park",
+  "system": "snes",
+  "file": "Jurassic Park (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Jurassic Park _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Jurassic Park 2: The Lost World",
+  "system": "md",
+  "file": "Jurassic Park 2 - The Lost World (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Jurassic Park 2 - The Lost World _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Keith Courage in Alpha Zones",
+  "system": "pce",
+  "file": "Keith Courage in Alpha Zones (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Keith Courage in Alpha Zones _USA_.jpg"
+ },
+ {
+  "title": "Kid Icarus",
+  "system": "nes",
+  "file": "Kid Icarus (USA, Europe).nes",
+  "core": "fceumm",
+  "art": "nes_Kid Icarus _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Killer Instinct",
+  "system": "snes",
+  "file": "Killer Instinct (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Killer Instinct _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "The King of Fighters '98",
+  "system": "neogeo",
+  "file": "kof98.zip",
+  "core": "fbneo",
+  "art": "neogeo_kof98.jpg"
+ },
+ {
+  "title": "King of the Monsters",
+  "system": "snes",
+  "file": "King of the Monsters (USA).zip",
+  "core": "snes9x",
+  "art": "snes_King of the Monsters _USA_.jpg"
+ },
+ {
+  "title": "King of the Monsters 2",
+  "system": "snes",
+  "file": "King of the Monsters 2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_King of the Monsters 2 _USA_.jpg"
+ },
+ {
+  "title": "Kirby Super Star",
+  "system": "snes",
+  "file": "Kirby Super Star (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Kirby Super Star _USA_.jpg"
+ },
+ {
+  "title": "Kirby's Avalanche",
+  "system": "snes",
+  "file": "Kirby's Avalanche (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Kirby_s Avalanche _USA_.jpg"
+ },
+ {
+  "title": "Kirby's Dream Course",
+  "system": "snes",
+  "file": "Kirby's Dream Course (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Kirby_s Dream Course _USA_.jpg"
+ },
+ {
+  "title": "Kirby's Dream Land 3",
+  "system": "snes",
+  "file": "Kirby's Dream Land 3 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Kirby_s Dream Land 3 _USA_.jpg"
+ },
+ {
+  "title": "Klax",
+  "system": "pce",
+  "file": "Klax (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Klax _USA_.jpg"
+ },
+ {
+  "title": "Krusty's Super Fun House",
+  "system": "snes",
+  "file": "Krusty's Super Fun House (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Krusty_s Super Fun House _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Kung Fu",
+  "system": "nes",
+  "file": "Kung Fu (U).nes",
+  "core": "fceumm",
+  "art": "nes_Kung Fu _U_.jpg"
+ },
+ {
+  "title": "The Legend of Zelda",
+  "system": "nes",
+  "file": "Legend of Zelda, The (U) (PRG1) [!].nes",
+  "core": "fceumm",
+  "art": "nes_Legend of Zelda_ The _U_ _PRG1_ ___.jpg"
+ },
+ {
+  "title": "Legend of Zelda, The: A Link to the Past",
+  "system": "snes",
+  "file": "Legend of Zelda, The - A Link to the Past (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Legend of Zelda_ The - A Link to the Past _USA_.jpg"
+ },
+ {
+  "title": "Lemmings",
+  "system": "snes",
+  "file": "Lemmings (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Lemmings _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Lemmings 2 - The Tribes",
+  "system": "snes",
+  "file": "Lemmings 2 - The Tribes (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Lemmings 2 - The Tribes _USA_.jpg"
+ },
+ {
+  "title": "The Lion King",
+  "system": "snes",
+  "file": "Lion King, The (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Lion King_ The _USA_.jpg"
+ },
+ {
+  "title": "Lotus II",
+  "system": "md",
+  "file": "Lotus II (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Lotus II _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Lotus Turbo Challenge",
+  "system": "md",
+  "file": "Lotus Turbo Challenge (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Lotus Turbo Challenge _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Maniac Mansion",
+  "system": "nes",
+  "file": "Maniac Mansion (U).nes",
+  "core": "fceumm",
+  "art": "nes_Maniac Mansion _U_.jpg"
+ },
+ {
+  "title": "Marble Madness",
+  "system": "md",
+  "file": "Marble Madness (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Marble Madness _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Mega Bomberman",
+  "system": "md",
+  "file": "Mega Bomberman (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Mega Bomberman _USA_.jpg"
+ },
+ {
+  "title": "Mega Man",
+  "system": "nes",
+  "file": "Mega Man (U).nes",
+  "core": "fceumm",
+  "art": "nes_Mega Man _U_.jpg"
+ },
+ {
+  "title": "Mega Man 2",
+  "system": "nes",
+  "file": "Mega Man 2 (U).nes",
+  "core": "fceumm",
+  "art": "nes_Mega Man 2 _U_.jpg"
+ },
+ {
+  "title": "Mega Man 3",
+  "system": "nes",
+  "file": "Mega Man 3 (U) [!].nes",
+  "core": "fceumm",
+  "art": "nes_Mega Man 3 _U_ ___.jpg"
+ },
+ {
+  "title": "Mega Man 4",
+  "system": "nes",
+  "file": "Mega Man 4 (U).nes",
+  "core": "fceumm",
+  "art": "nes_Mega Man 4 _U_.jpg"
+ },
+ {
+  "title": "Mega Man 7",
+  "system": "snes",
+  "file": "Mega Man 7 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mega Man 7 _USA_.jpg"
+ },
+ {
+  "title": "Mega Man X",
+  "system": "snes",
+  "file": "Mega Man X (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Mega Man X _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Mega Man X2",
+  "system": "snes",
+  "file": "Mega Man X2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mega Man X2 _USA_.jpg"
+ },
+ {
+  "title": "Mega Man X3",
+  "system": "snes",
+  "file": "Mega Man X3 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mega Man X3 _USA_.jpg"
+ },
+ {
+  "title": "Metal Slug",
+  "system": "neogeo",
+  "file": "mslug.zip",
+  "core": "fbneo",
+  "art": "neogeo_mslug.jpg"
+ },
+ {
+  "title": "Metal Slug 2",
+  "system": "neogeo",
+  "file": "mslug2.zip",
+  "core": "fbneo",
+  "art": "neogeo_mslug2.jpg"
+ },
+ {
+  "title": "Metal Slug 3",
+  "system": "neogeo",
+  "file": "mslug3.zip",
+  "core": "fbneo",
+  "art": "neogeo_mslug3.jpg"
+ },
+ {
+  "title": "Metal Slug 4",
+  "system": "neogeo",
+  "file": "mslug4.zip",
+  "core": "fbneo",
+  "art": "neogeo_mslug4.jpg"
+ },
+ {
+  "title": "Metal Slug 5",
+  "system": "neogeo",
+  "file": "mslug5.zip",
+  "core": "fbneo",
+  "art": "neogeo_mslug5.jpg"
+ },
+ {
+  "title": "Metal Slug X",
+  "system": "neogeo",
+  "file": "mslugx.zip",
+  "core": "fbneo",
+  "art": "neogeo_mslugx.jpg"
+ },
+ {
+  "title": "Metroid",
+  "system": "nes",
+  "file": "Metroid (U).nes",
+  "core": "fceumm",
+  "art": "nes_Metroid _U_.jpg"
+ },
+ {
+  "title": "Michael Jackson's Moonwalker",
+  "system": "md",
+  "file": "Michael Jackson's Moonwalker (World) (Rev A).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Michael Jackson_s Moonwalker _World_ _Rev A_.jpg"
+ },
+ {
+  "title": "Mickey Mania: The Timeless Adventures of Mickey Mouse",
+  "system": "snes",
+  "file": "Mickey Mania - The Timeless Adventures of Mickey Mouse (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mickey Mania - The Timeless Adventures of Mickey Mouse _USA_.jpg"
+ },
+ {
+  "title": "Mickey Mousecapade",
+  "system": "nes",
+  "file": "Mickey Mousecapade (U).nes",
+  "core": "fceumm",
+  "art": "nes_Mickey Mousecapade _U_.jpg"
+ },
+ {
+  "title": "Mickey's Ultimate Challenge",
+  "system": "md",
+  "file": "Mickey's Ultimate Challenge (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Mickey_s Ultimate Challenge _USA_.jpg"
+ },
+ {
+  "title": "Micro Machines",
+  "system": "snes",
+  "file": "Micro Machines (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Micro Machines _USA_.jpg"
+ },
+ {
+  "title": "Micro Machines 2: Turbo Tournament",
+  "system": "snes",
+  "file": "Micro Machines 2 - Turbo Tournament (Europe).zip",
+  "core": "snes9x",
+  "art": "snes_Micro Machines 2 - Turbo Tournament _Europe_.jpg"
+ },
+ {
+  "title": "Micro Machines 2: Turbo Tournament",
+  "system": "md",
+  "file": "Micro Machines 2 - Turbo Tournament (Europe) (J-Cart).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Micro Machines 2 - Turbo Tournament _Europe_ _J-Cart_.jpg"
+ },
+ {
+  "title": "Mike Tyson's Punch-Out!!",
+  "system": "nes",
+  "file": "Mike Tyson's Punch-Out!! (U).nes",
+  "core": "fceumm",
+  "art": "nes_Mike Tyson_s Punch-Out__ _U_.jpg"
+ },
+ {
+  "title": "Mortal Kombat",
+  "system": "snes",
+  "file": "Mortal Kombat (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mortal Kombat _USA_.jpg"
+ },
+ {
+  "title": "Mortal Kombat 3",
+  "system": "snes",
+  "file": "Mortal Kombat 3 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mortal Kombat 3 _USA_.jpg"
+ },
+ {
+  "title": "Mortal Kombat II",
+  "system": "snes",
+  "file": "Mortal Kombat II (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Mortal Kombat II _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Mr. Do!",
+  "system": "snes",
+  "file": "Mr. Do! (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Mr. Do_ _USA_.jpg"
+ },
+ {
+  "title": "Ms. Pac-Man",
+  "system": "snes",
+  "file": "Ms. Pac-Man (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Ms. Pac-Man _USA_.jpg"
+ },
+ {
+  "title": "NAM-1975",
+  "system": "neogeo",
+  "file": "nam1975.zip",
+  "core": "fbneo",
+  "art": "neogeo_nam1975.jpg"
+ },
+ {
+  "title": "NBA Jam: Tournament Edition",
+  "system": "snes",
+  "file": "NBA Jam - Tournament Edition (USA).zip",
+  "core": "snes9x",
+  "art": "snes_NBA Jam - Tournament Edition _USA_.jpg"
+ },
+ {
+  "title": "Neo Bomberman",
+  "system": "neogeo",
+  "file": "neobombe.zip",
+  "core": "fbneo",
+  "art": "neogeo_neobombe.jpg"
+ },
+ {
+  "title": "Neo Turf Masters",
+  "system": "neogeo",
+  "file": "turfmast.zip",
+  "core": "fbneo",
+  "art": "neogeo_turfmast.jpg"
+ },
+ {
+  "title": "Ninja Gaiden Trilogy",
+  "system": "snes",
+  "file": "Ninja Gaiden Trilogy (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Ninja Gaiden Trilogy _USA_.jpg"
+ },
+ {
+  "title": "Nobunaga's Ambition",
+  "system": "snes",
+  "file": "Nobunaga's Ambition (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Nobunaga_s Ambition _USA_.jpg"
+ },
+ {
+  "title": "Out of this World",
+  "system": "snes",
+  "file": "Out of this World (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Out of this World _USA_.jpg"
+ },
+ {
+  "title": "Out Run",
+  "system": "pce",
+  "file": "Out Run (Japan).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Out Run _Japan_.jpg"
+ },
+ {
+  "title": "OutRun 2019",
+  "system": "md",
+  "file": "OutRun 2019 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_OutRun 2019 _USA_.jpg"
+ },
+ {
+  "title": "Pac-Attack",
+  "system": "snes",
+  "file": "Pac-Attack (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Pac-Attack _USA_.jpg"
+ },
+ {
+  "title": "Pac-In-Time",
+  "system": "snes",
+  "file": "Pac-In-Time (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Pac-In-Time _USA_.jpg"
+ },
+ {
+  "title": "Pac-Man 2: The New Adventures",
+  "system": "snes",
+  "file": "Pac-Man 2 - The New Adventures (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Pac-Man 2 - The New Adventures _USA_.jpg"
+ },
+ {
+  "title": "Pac-Mania",
+  "system": "md",
+  "file": "Pac-Mania (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Pac-Mania _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Paperboy",
+  "system": "md",
+  "file": "Paperboy (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Paperboy _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Paperboy 2",
+  "system": "snes",
+  "file": "Paperboy 2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Paperboy 2 _USA_.jpg"
+ },
+ {
+  "title": "Parasol Stars: The Story of Bubble Bobble III",
+  "system": "pce",
+  "file": "Parasol Stars - The Story of Bubble Bobble III (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Parasol Stars - The Story of Bubble Bobble III _USA_.jpg"
+ },
+ {
+  "title": "Pilotwings",
+  "system": "snes",
+  "file": "Pilotwings (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Pilotwings _USA_.jpg"
+ },
+ {
+  "title": "Pitfall: The Mayan Adventure",
+  "system": "snes",
+  "file": "Pitfall - The Mayan Adventure (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Pitfall - The Mayan Adventure _USA_.jpg"
+ },
+ {
+  "title": "Puzz Loop 2",
+  "system": "cps2",
+  "file": "pzloop2.zip",
+  "core": "fbalpha2012_cps2",
+  "art": "cps2_pzloop2.jpg"
+ },
+ {
+  "title": "Puzzle Bobble: Bust-A-Move",
+  "system": "snes",
+  "file": "Puzzle Bobble - Bust-A-Move (Europe).zip",
+  "core": "snes9x",
+  "art": "snes_Puzzle Bobble - Bust-A-Move _Europe_.jpg"
+ },
+ {
+  "title": "Q-bert 3",
+  "system": "snes",
+  "file": "Q-bert 3 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Q-bert 3 _USA_.jpg"
+ },
+ {
+  "title": "R-Type",
+  "system": "pce",
+  "file": "R-Type (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_R-Type _USA_.jpg"
+ },
+ {
+  "title": "R-Type III",
+  "system": "snes",
+  "file": "R-Type III (USA).zip",
+  "core": "snes9x",
+  "art": "snes_R-Type III _USA_.jpg"
+ },
+ {
+  "title": "Race Drivin'",
+  "system": "md",
+  "file": "Race Drivin' (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Race Drivin_ _USA_.jpg"
+ },
+ {
+  "title": "Rad Racer",
+  "system": "nes",
+  "file": "Rad Racer (U).nes",
+  "core": "fceumm",
+  "art": "nes_Rad Racer _U_.jpg"
+ },
+ {
+  "title": "Raiden",
+  "system": "pce",
+  "file": "Raiden (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Raiden _USA_.jpg"
+ },
+ {
+  "title": "Ranma 1-2 - Hard Battle",
+  "system": "snes",
+  "file": "Ranma 1-2 - Hard Battle (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Ranma 1-2 - Hard Battle _USA_.jpg"
+ },
+ {
+  "title": "River City Ransom",
+  "system": "nes",
+  "file": "River City Ransom (U).nes",
+  "core": "fceumm",
+  "art": "nes_River City Ransom _U_.jpg"
+ },
+ {
+  "title": "Rygar",
+  "system": "nes",
+  "file": "Rygar (U).nes",
+  "core": "fceumm",
+  "art": "nes_Rygar _U_.jpg"
+ },
+ {
+  "title": "Sengoku",
+  "system": "neogeo",
+  "file": "sengoku.zip",
+  "core": "fbneo",
+  "art": "neogeo_sengoku.jpg"
+ },
+ {
+  "title": "Sengoku 2",
+  "system": "neogeo",
+  "file": "sengoku2.zip",
+  "core": "fbneo",
+  "art": "neogeo_sengoku2.jpg"
+ },
+ {
+  "title": "Sengoku 3",
+  "system": "neogeo",
+  "file": "sengoku3.zip",
+  "core": "fbneo",
+  "art": "neogeo_sengoku3.jpg"
+ },
+ {
+  "title": "Shadowgate",
+  "system": "nes",
+  "file": "Shadowgate (USA).nes",
+  "core": "fceumm",
+  "art": "nes_Shadowgate _USA_.jpg"
+ },
+ {
+  "title": "Shinobi III: Return of the Ninja Master",
+  "system": "md",
+  "file": "Shinobi III - Return of the Ninja Master (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Shinobi III - Return of the Ninja Master _USA_.jpg"
+ },
+ {
+  "title": "SimCity 2000: The Ultimate City Simulator",
+  "system": "snes",
+  "file": "SimCity 2000 - The Ultimate City Simulator (USA).zip",
+  "core": "snes9x",
+  "art": "snes_SimCity 2000 - The Ultimate City Simulator _USA_.jpg"
+ },
+ {
+  "title": "SimEarth: The Living Planet",
+  "system": "snes",
+  "file": "SimEarth - The Living Planet (USA).zip",
+  "core": "snes9x",
+  "art": "snes_SimEarth - The Living Planet _USA_.jpg"
+ },
+ {
+  "title": "Sonic & Knuckles",
+  "system": "md",
+  "file": "Sonic & Knuckles (World).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Sonic _ Knuckles _World_.jpg"
+ },
+ {
+  "title": "Sonic the Hedgehog",
+  "system": "md",
+  "file": "Sonic the Hedgehog (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Sonic the Hedgehog _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Sonic the Hedgehog 2",
+  "system": "md",
+  "file": "Sonic the Hedgehog 2 (World) (Rev A).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Sonic the Hedgehog 2 _World_ _Rev A_.jpg"
+ },
+ {
+  "title": "Sonic the Hedgehog 3",
+  "system": "md",
+  "file": "Sonic the Hedgehog 3 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Sonic the Hedgehog 3 _USA_.jpg"
+ },
+ {
+  "title": "Space Harrier",
+  "system": "pce",
+  "file": "Space Harrier (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Space Harrier _USA_.jpg"
+ },
+ {
+  "title": "Space Harrier II",
+  "system": "md",
+  "file": "Space Harrier II (World).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Space Harrier II _World_.jpg"
+ },
+ {
+  "title": "Space Invaders 91",
+  "system": "md",
+  "file": "Space Invaders 91 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Space Invaders 91 _USA_.jpg"
+ },
+ {
+  "title": "Spider-Man",
+  "system": "snes",
+  "file": "Spider-Man (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Spider-Man _USA_.jpg"
+ },
+ {
+  "title": "Spider-Man: Venom - Maximum Carnage",
+  "system": "snes",
+  "file": "Spider-Man - Venom - Maximum Carnage (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Spider-Man - Venom - Maximum Carnage _USA_.jpg"
+ },
+ {
+  "title": "Spider-Man: X-Men - Arcade's Revenge",
+  "system": "snes",
+  "file": "Spider-Man - X-Men - Arcade's Revenge (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Spider-Man - X-Men - Arcade_s Revenge _USA_.jpg"
+ },
+ {
+  "title": "Splatterhouse",
+  "system": "pce",
+  "file": "Splatterhouse (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Splatterhouse _USA_.jpg"
+ },
+ {
+  "title": "Splatterhouse 2",
+  "system": "md",
+  "file": "Splatterhouse 2 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Splatterhouse 2 _USA_.jpg"
+ },
+ {
+  "title": "Splatterhouse 3",
+  "system": "md",
+  "file": "Splatterhouse 3 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Splatterhouse 3 _USA_.jpg"
+ },
+ {
+  "title": "Star Fox",
+  "system": "snes",
+  "file": "Star Fox (USA) (Rev 2).zip",
+  "core": "snes9x",
+  "art": "snes_Star Fox _USA_ _Rev 2_.jpg"
+ },
+ {
+  "title": "Star Fox 2",
+  "system": "snes",
+  "file": "Star Fox 2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Star Fox 2 _USA_.jpg"
+ },
+ {
+  "title": "Stargate",
+  "system": "snes",
+  "file": "Stargate (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Stargate _USA_.jpg"
+ },
+ {
+  "title": "Street Fighter Alpha",
+  "system": "cps2",
+  "file": "sfa.zip",
+  "core": "fbalpha2012_cps2",
+  "art": "cps2_sfa.jpg"
+ },
+ {
+  "title": "Street Fighter Alpha 2",
+  "system": "cps2",
+  "file": "sfa2.zip",
+  "core": "fbalpha2012_cps2",
+  "art": "cps2_sfa2.jpg"
+ },
+ {
+  "title": "Street Fighter Alpha 3",
+  "system": "cps2",
+  "file": "sfa3.zip",
+  "core": "fbalpha2012_cps2",
+  "art": "cps2_sfa3.jpg"
+ },
+ {
+  "title": "Street Fighter II Turbo",
+  "system": "snes",
+  "file": "Street Fighter II Turbo (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Street Fighter II Turbo _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Street Fighter II': Champion Edition",
+  "system": "pce",
+  "file": "Street Fighter II' - Champion Edition (Japan).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Street Fighter II_ - Champion Edition _Japan_.jpg"
+ },
+ {
+  "title": "Streets of Rage 2",
+  "system": "md",
+  "file": "Streets of Rage 2 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Streets of Rage 2 _USA_.jpg"
+ },
+ {
+  "title": "Streets of Rage 3",
+  "system": "md",
+  "file": "Streets of Rage 3 (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Streets of Rage 3 _USA_.jpg"
+ },
+ {
+  "title": "Strider",
+  "system": "md",
+  "file": "Strider (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Strider _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Strider Returns: Journey from Darkness",
+  "system": "md",
+  "file": "Strider Returns - Journey from Darkness (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Strider Returns - Journey from Darkness _USA_.jpg"
+ },
+ {
+  "title": "Super Bomberman",
+  "system": "snes",
+  "file": "Super Bomberman (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Bomberman _USA_.jpg"
+ },
+ {
+  "title": "Super Bomberman 2",
+  "system": "snes",
+  "file": "Super Bomberman 2 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Bomberman 2 _USA_.jpg"
+ },
+ {
+  "title": "Super Bomberman 3",
+  "system": "snes",
+  "file": "Super Bomberman 3 (Europe).zip",
+  "core": "snes9x",
+  "art": "snes_Super Bomberman 3 _Europe_.jpg"
+ },
+ {
+  "title": "Super Bomberman 5",
+  "system": "snes",
+  "file": "Super Bomberman 5 (Japan).zip",
+  "core": "snes9x",
+  "art": "snes_Super Bomberman 5 _Japan_.jpg"
+ },
+ {
+  "title": "Super Buster Bros.",
+  "system": "snes",
+  "file": "Super Buster Bros. (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Super Buster Bros. _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Super C",
+  "system": "nes",
+  "file": "Super C (USA).nes",
+  "core": "fceumm",
+  "art": "nes_Super C _USA_.jpg"
+ },
+ {
+  "title": "Super Castlevania IV",
+  "system": "snes",
+  "file": "Super Castlevania IV (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Castlevania IV _USA_.jpg"
+ },
+ {
+  "title": "Super Ghouls'n Ghosts",
+  "system": "snes",
+  "file": "Super Ghouls'n Ghosts (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Ghouls_n Ghosts _USA_.jpg"
+ },
+ {
+  "title": "Super Hydlide",
+  "system": "md",
+  "file": "Super Hydlide (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Super Hydlide _USA_.jpg"
+ },
+ {
+  "title": "Super Mario All-Stars",
+  "system": "snes",
+  "file": "Super Mario All-Stars (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Mario All-Stars _USA_.jpg"
+ },
+ {
+  "title": "Super Mario Bros",
+  "system": "nes",
+  "file": "Super Mario Bros (E).nes",
+  "core": "fceumm",
+  "art": "nes_Super Mario Bros _E_.jpg"
+ },
+ {
+  "title": "Super Mario Bros 2",
+  "system": "nes",
+  "file": "Super Mario Bros 2 (E).nes",
+  "core": "fceumm",
+  "art": "nes_Super Mario Bros 2 _E_.jpg"
+ },
+ {
+  "title": "Super Mario Bros 3",
+  "system": "nes",
+  "file": "Super Mario Bros 3 (E).nes",
+  "core": "fceumm",
+  "art": "nes_Super Mario Bros 3 _E_.jpg"
+ },
+ {
+  "title": "Super Mario Kart",
+  "system": "snes",
+  "file": "Super Mario Kart (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Mario Kart _USA_.jpg"
+ },
+ {
+  "title": "Super Mario World",
+  "system": "snes",
+  "file": "Super Mario World (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Mario World _USA_.jpg"
+ },
+ {
+  "title": "Super Mario World 2: Yoshi's Island",
+  "system": "snes",
+  "file": "Super Mario World 2 - Yoshi's Island (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Super Mario World 2 - Yoshi_s Island _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Super Metroid",
+  "system": "snes",
+  "file": "Super Metroid (Japan, USA) (En,Ja).zip",
+  "core": "snes9x",
+  "art": "snes_Super Metroid _Japan_ USA_ _En_Ja_.jpg"
+ },
+ {
+  "title": "Super Pinball: Behind the Mask",
+  "system": "snes",
+  "file": "Super Pinball - Behind the Mask (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Super Pinball - Behind the Mask _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Super Pitfall",
+  "system": "nes",
+  "file": "Super Pitfall (USA).nes",
+  "core": "fceumm",
+  "art": "nes_Super Pitfall _USA_.jpg"
+ },
+ {
+  "title": "Super Punch-Out!!",
+  "system": "snes",
+  "file": "Super Punch-Out!! (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Punch-Out__ _USA_.jpg"
+ },
+ {
+  "title": "Super R-Type",
+  "system": "snes",
+  "file": "Super R-Type (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super R-Type _USA_.jpg"
+ },
+ {
+  "title": "Super Smash T.V.",
+  "system": "snes",
+  "file": "Super Smash T.V. (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Smash T.V. _USA_.jpg"
+ },
+ {
+  "title": "Super Street Fighter II",
+  "system": "snes",
+  "file": "Super Street Fighter II (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Super Street Fighter II _USA_.jpg"
+ },
+ {
+  "title": "Super Volleyball",
+  "system": "pce",
+  "file": "Super Volleyball (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Super Volleyball _USA_.jpg"
+ },
+ {
+  "title": "Taito Chase H.Q.",
+  "system": "pce",
+  "file": "Taito Chase H.Q. (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Taito Chase H.Q. _USA_.jpg"
+ },
+ {
+  "title": "TaleSpin",
+  "system": "pce",
+  "file": "TaleSpin (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_TaleSpin _USA_.jpg"
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles",
+  "system": "nes",
+  "file": "Teenage Mutant Ninja Turtles (U).nes",
+  "core": "fceumm",
+  "art": "nes_Teenage Mutant Ninja Turtles _U_.jpg"
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+  "system": "snes",
+  "file": "Teenage Mutant Ninja Turtles IV - Turtles in Time (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Teenage Mutant Ninja Turtles IV - Turtles in Time _USA_.jpg"
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+  "system": "snes",
+  "file": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Teenage Mutant Ninja Turtles - Tournament Fighters _USA_.jpg"
+ },
+ {
+  "title": "Test Drive II - The Duel",
+  "system": "md",
+  "file": "Test Drive II - The Duel (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Test Drive II - The Duel _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Tetris",
+  "system": "nes",
+  "file": "Tetris (USA) (Unl).nes",
+  "core": "fceumm",
+  "art": "nes_Tetris _USA_ _Unl_.jpg"
+ },
+ {
+  "title": "Tetris & Dr. Mario",
+  "system": "snes",
+  "file": "Tetris & Dr. Mario (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Tetris _ Dr. Mario _USA_.jpg"
+ },
+ {
+  "title": "Tetris 2",
+  "system": "snes",
+  "file": "Tetris 2 (USA) (Rev 1).zip",
+  "core": "snes9x",
+  "art": "snes_Tetris 2 _USA_ _Rev 1_.jpg"
+ },
+ {
+  "title": "Tetris Attack",
+  "system": "snes",
+  "file": "Tetris Attack (USA) (En,Ja).zip",
+  "core": "snes9x",
+  "art": "snes_Tetris Attack _USA_ _En_Ja_.jpg"
+ },
+ {
+  "title": "Toys",
+  "system": "md",
+  "file": "Toys (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Toys _USA_.jpg"
+ },
+ {
+  "title": "Trojan",
+  "system": "nes",
+  "file": "Trojan (Europe).nes",
+  "core": "fceumm",
+  "art": "nes_Trojan _Europe_.jpg"
+ },
+ {
+  "title": "Turbo OutRun",
+  "system": "md",
+  "file": "Turbo OutRun (Japan, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Turbo OutRun _Japan_ Europe_.jpg"
+ },
+ {
+  "title": "Turrican",
+  "system": "pce",
+  "file": "Turrican (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Turrican _USA_.jpg"
+ },
+ {
+  "title": "Ultimate Mortal Kombat 3",
+  "system": "snes",
+  "file": "Ultimate Mortal Kombat 3 (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Ultimate Mortal Kombat 3 _USA_.jpg"
+ },
+ {
+  "title": "Valis",
+  "system": "md",
+  "file": "Valis (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Valis _USA_.jpg"
+ },
+ {
+  "title": "Valis III",
+  "system": "md",
+  "file": "Valis III (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Valis III _USA_.jpg"
+ },
+ {
+  "title": "Vigilante",
+  "system": "pce",
+  "file": "Vigilante (USA).pce",
+  "core": "mednafen_pce_fast",
+  "art": "pce_Vigilante _USA_.jpg"
+ },
+ {
+  "title": "Virtua Racing",
+  "system": "md",
+  "file": "Virtua Racing (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Virtua Racing _USA_.jpg"
+ },
+ {
+  "title": "Virtual Pinball",
+  "system": "md",
+  "file": "Virtual Pinball (USA, Europe).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Virtual Pinball _USA_ Europe_.jpg"
+ },
+ {
+  "title": "Who Framed Roger Rabbit",
+  "system": "nes",
+  "file": "Who Framed Roger Rabbit (U).nes",
+  "core": "fceumm",
+  "art": "nes_Who Framed Roger Rabbit _U_.jpg"
+ },
+ {
+  "title": "Wizards & Warriors",
+  "system": "nes",
+  "file": "Wizards & Warriors (Europe).nes",
+  "core": "fceumm",
+  "art": "nes_Wizards _ Warriors _Europe_.jpg"
+ },
+ {
+  "title": "Worms",
+  "system": "snes",
+  "file": "Worms (Europe).zip",
+  "core": "snes9x",
+  "art": "snes_Worms _Europe_.jpg"
+ },
+ {
+  "title": "Yoshi's Cookie",
+  "system": "snes",
+  "file": "Yoshi's Cookie (USA).zip",
+  "core": "snes9x",
+  "art": "snes_Yoshi_s Cookie _USA_.jpg"
+ },
+ {
+  "title": "Ys III",
+  "system": "md",
+  "file": "Ys III (USA).md",
+  "core": "genesis_plus_gx",
+  "art": "md_Ys III _USA_.jpg"
+ },
+ {
+  "title": "Zelda 2: The Adventure of Link",
+  "system": "nes",
+  "file": "Zelda 2 - The Adventure of Link (U).nes",
+  "core": "fceumm",
+  "art": "nes_Zelda 2 - The Adventure of Link _U_.jpg"
+ }
+]

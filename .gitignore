@@ -1,0 +1,9 @@
+ROM/
+ROM-removed/
+art/
+apks/
+launcher/build/
+*.log
+*.txt
+retroarch.cfg.backup
+art-work/
